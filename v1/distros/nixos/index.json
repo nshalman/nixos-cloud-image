@@ -3,7 +3,7 @@
   "name": "NixOS (community build)",
   "os_family": "linux",
   "homepage": "https://github.com/nshalman/nixos-cloud-image",
-  "checked_at": "2026-11-30T05:31:06.926028611Z",
+  "checked_at": "2026-12-01T06:49:50.299511196Z",
   "dev_channel": "unstable",
   "releases": [
     {
