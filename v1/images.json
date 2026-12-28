@@ -6,7 +6,7 @@
         "name": "NixOS (community build)",
         "os_family": "linux",
         "homepage": "https://github.com/nshalman/nixos-cloud-image",
-        "checked_at": "2026-12-21T05:31:36.308757638Z"
+        "checked_at": "2026-12-28T05:30:23.453677783Z"
       },
       "release": {
         "id": "26.05",
@@ -72,7 +72,7 @@
         "name": "NixOS (community build)",
         "os_family": "linux",
         "homepage": "https://github.com/nshalman/nixos-cloud-image",
-        "checked_at": "2026-12-21T05:31:36.308757638Z"
+        "checked_at": "2026-12-28T05:30:23.453677783Z"
       },
       "release": {
         "id": "unstable",
@@ -85,10 +85,10 @@
         "osinfo": null
       },
       "build": {
-        "build": "27.05.20261216.23bf328-x6wga9yv",
+        "build": "27.05.20261226.08188e7-q2vggzm1",
         "point_release": null,
-        "published_at": "2026-12-21T05:30:44Z",
-        "first_seen": "2026-12-21T05:31:36.308757638Z",
+        "published_at": "2026-12-28T05:29:46Z",
+        "first_seen": "2026-12-28T05:30:23.453677783Z",
         "osinfo": null,
         "artifacts": [
           {
@@ -102,10 +102,10 @@
               "nocloud"
             ],
             "ssh_key_injection": true,
-            "size": 734236672,
+            "size": 734785536,
             "locations": [
               {
-                "url": "https://github.com/nshalman/nixos-cloud-image/releases/download/27.05.20261216.23bf328-x6wga9yv/nixos-smartos-x86_64.qcow2",
+                "url": "https://github.com/nshalman/nixos-cloud-image/releases/download/27.05.20261226.08188e7-q2vggzm1/nixos-smartos-x86_64.qcow2",
                 "kind": "primary",
                 "redirects_off_host": true
               }
@@ -114,9 +114,9 @@
               "digests": [
                 {
                   "algorithm": "sha256",
-                  "value": "dd9eaa173c9c58cfe583c3d5ae9f328b6544fc15d9a161e8a1f6f998e6fd23be",
+                  "value": "535a8262f3d4c825620e109f7b62b75236df3ed43a6c723930db14a14bd1af27",
                   "source": {
-                    "url": "https://github.com/nshalman/nixos-cloud-image/releases/download/27.05.20261216.23bf328-x6wga9yv/nixos-smartos-x86_64.qcow2.sha256",
+                    "url": "https://github.com/nshalman/nixos-cloud-image/releases/download/27.05.20261226.08188e7-q2vggzm1/nixos-smartos-x86_64.qcow2.sha256",
                     "format": "gnu",
                     "filename": "nixos-smartos-x86_64.qcow2"
                   }
