@@ -3,10 +3,10 @@
   "release": "26.05",
   "builds": [
     {
-      "build": "26.05.20261129.9aa1957-3rg2qllj",
+      "build": "26.05.20261230.2709090-3ymgnbwb",
       "point_release": null,
-      "published_at": "2026-12-01T06:49:23Z",
-      "first_seen": "2026-12-01T06:49:50.299511196Z",
+      "published_at": "2027-01-01T06:37:41Z",
+      "first_seen": "2027-01-01T06:38:11.247791569Z",
       "osinfo": null,
       "artifacts": [
         {
@@ -20,10 +20,10 @@
             "nocloud"
           ],
           "ssh_key_injection": true,
-          "size": 723156480,
+          "size": 724902400,
           "locations": [
             {
-              "url": "https://github.com/nshalman/nixos-cloud-image/releases/download/26.05.20261129.9aa1957-3rg2qllj/nixos-smartos-x86_64.qcow2",
+              "url": "https://github.com/nshalman/nixos-cloud-image/releases/download/26.05.20261230.2709090-3ymgnbwb/nixos-smartos-x86_64.qcow2",
               "kind": "primary",
               "redirects_off_host": true
             }
@@ -32,9 +32,9 @@
             "digests": [
               {
                 "algorithm": "sha256",
-                "value": "53c2d41f9c78e3330e923c4fc6f8dad47db291112f0916c6c12f51bc454839c5",
+                "value": "d11455dce6d0c2a6dc6bd73b2d88ab0c276fa48e38091d03966dc074af93b186",
                 "source": {
-                  "url": "https://github.com/nshalman/nixos-cloud-image/releases/download/26.05.20261129.9aa1957-3rg2qllj/nixos-smartos-x86_64.qcow2.sha256",
+                  "url": "https://github.com/nshalman/nixos-cloud-image/releases/download/26.05.20261230.2709090-3ymgnbwb/nixos-smartos-x86_64.qcow2.sha256",
                   "format": "gnu",
                   "filename": "nixos-smartos-x86_64.qcow2"
                 }
